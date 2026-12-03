@@ -1,5 +1,7 @@
 # J.A.R.V.I.S.
 
+> **Quer rodar no Windows com modelo grátis? Leia o [GUIA-INSTALACAO.md](GUIA-INSTALACAO.md) (passo a passo em português).**
+
 A browser voice assistant with an Iron Man holographic interface. Say
 **"Hey Jarvis"**, he wakes, listens, and does real things through your tools —
 searches the web, generates images, drives your phone, reads your mail. The face
